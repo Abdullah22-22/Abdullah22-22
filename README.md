@@ -10,7 +10,7 @@
 
 <a href="https://www.linkedin.com/in/abdullah-al-tameemi-b75605325/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/Abdullah22-22"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="mailto:YOUR@EMAIL.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:abdullahaltameemi28@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
@@ -180,20 +180,19 @@ flowchart LR
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abdullah22-22&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&include_all_commits=true"/>
-<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah22-22&layout=compact&hide_border=true&theme=tokyonight&langs_count=8"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abdullah22-22&theme=tokyonight"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abdullah22-22&theme=tokyonight"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Abdullah22-22&theme=tokyonight"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Abdullah22-22&theme=tokyonight&utcOffset=3"/>
 
 <br/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah22-22&hide_border=true&theme=tokyonight"/>
+<img width="95%" src="https://streak-stats.demolab.com/?user=Abdullah22-22&hide_border=true&theme=tokyonight"/>
 
 <br/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah22-22&theme=tokyo-night&hide_border=true&area=true"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Abdullah22-22&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8"/>
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abdullah22-22&theme=tokyonight"/>
 
 </div>
 
@@ -201,21 +200,22 @@ flowchart LR
 
 ## 🚀 Featured Projects
 
+<!--
+  استبدل REPO_NAME باسم الريبو الحقيقي والوصف، واحذف أي صف لا تحتاجه.
+  Replace REPO_NAME with your real repository names.
+-->
+
+| Project | Description | Tech |
+|:--|:--|:--|
+| 🏦 **[Open Banking Startup](https://github.com/Abdullah22-22/REPO_NAME)** | A FinTech platform that connects to real banking APIs and turns raw financial data into actionable insights. | `Java` `Node.js` `PostgreSQL` `OAuth 2.0` |
+| 📱 **[REPO_NAME](https://github.com/Abdullah22-22/REPO_NAME)** | Short description of what it does and why you built it. | `React Native` `Expo` `Firebase` |
+| ⚙️ **[REPO_NAME](https://github.com/Abdullah22-22/REPO_NAME)** | Short description of what it does and why you built it. | `Java` `Spring Boot` `MySQL` |
+| 🌐 **[REPO_NAME](https://github.com/Abdullah22-22/REPO_NAME)** | Short description of what it does and why you built it. | `React` `TypeScript` `MongoDB` |
+
 <div align="center">
-
-<a href="https://github.com/Abdullah22-22/REPO_ONE">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abdullah22-22&repo=REPO_ONE&theme=tokyonight&hide_border=true"/>
-</a>
-<a href="https://github.com/Abdullah22-22/REPO_TWO">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abdullah22-22&repo=REPO_TWO&theme=tokyonight&hide_border=true"/>
-</a>
-<a href="https://github.com/Abdullah22-22/REPO_THREE">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abdullah22-22&repo=REPO_THREE&theme=tokyonight&hide_border=true"/>
-</a>
-<a href="https://github.com/Abdullah22-22/REPO_FOUR">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abdullah22-22&repo=REPO_FOUR&theme=tokyonight&hide_border=true"/>
-</a>
-
+  <a href="https://github.com/Abdullah22-22?tab=repositories">
+    <img src="https://img.shields.io/badge/See%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </div>
 
 ---
@@ -242,7 +242,7 @@ I'm currently looking for **internship and junior backend opportunities** in Fin
 Feel free to reach out — I'd love to hear about what you're building.
 
 <a href="https://www.linkedin.com/in/abdullah-al-tameemi-b75605325/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:YOUR@EMAIL.com"><img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:abdullahaltameemi28@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/>
 
