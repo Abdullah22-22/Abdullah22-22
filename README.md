@@ -36,7 +36,7 @@ role:         Software Engineering Student · Backend-Focused Developer
 location:     Helsinki, Finland 🇫🇮
 university:   Metropolia University of Applied Sciences
 coding_since: 2024
-core_stack:   [Java, Python, Node.js, TypeScript, SQL]
+core_stack:   [JavaScript, TypeScript, Python, Java, SQL]
 passion:      FinTech · Open Banking · Clean Backend Architecture
 building:     An Open Banking startup project
 status:       Open to internships & junior developer roles
@@ -45,8 +45,8 @@ status:       Open to internships & junior developer roles
 ### 🎯 Current Focus
 
 - 🎓 Studying Software Engineering @ **Metropolia UAS**
-- ☕ Going deep into **Java** — OOP, Spring Boot, clean architecture
-- 🏦 Building a **FinTech startup project** on top of Open Banking APIs
+- ☕ Going deep into **Java & Spring Boot** — OOP and clean architecture
+- 🏦 Building **SplitPay**, a FinTech startup project on top of Open Banking APIs
 - 🔧 Designing and consuming **REST APIs**, databases, and backend services
 - 📱 Shipping cross-platform mobile apps with **React Native & Expo**
 - 💼 **Actively looking for** an internship or junior backend role in Finland
@@ -61,13 +61,14 @@ status:       Open to internships & junior developer roles
 
 ### 💻 Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,ts,js,html,css&perline=6"/>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,html,css&perline=7"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
 </p>
 
@@ -76,11 +77,12 @@ status:       Open to internships & junior developer roles
 
 ### ⚙️ Backend & Frameworks
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,react&perline=6"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,react&perline=6"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST%20API-02569B?style=flat-square&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
   <img src="https://img.shields.io/badge/OAuth%202.0-EB5424?style=flat-square&logo=auth0&logoColor=white"/>
@@ -184,7 +186,7 @@ flowchart LR
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abdullah22-22&theme=tokyonight"/>
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Abdullah22-22&theme=tokyonight"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Abdullah22-22&theme=tokyonight&utcOffset=3"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Abdullah22-22&theme=tokyonight&utcOffset=2"/>
 
 <br/>
 
@@ -201,20 +203,17 @@ flowchart LR
 ## 🚀 Featured Projects
 
 <!--
-  استبدل REPO_NAME باسم الريبو الحقيقي والوصف، واحذف أي صف لا تحتاجه.
-  Replace REPO_NAME with your real repository names.
+  أضف صفًا جديدًا لكل مشروع تريد عرضه.
 -->
 
 | Project | Description | Tech |
 |:--|:--|:--|
-| 🏦 **[Open Banking Startup](https://github.com/Abdullah22-22/REPO_NAME)** | A FinTech platform that connects to real banking APIs and turns raw financial data into actionable insights. | `Java` `Node.js` `PostgreSQL` `OAuth 2.0` |
-| 📱 **[REPO_NAME](https://github.com/Abdullah22-22/REPO_NAME)** | Short description of what it does and why you built it. | `React Native` `Expo` `Firebase` |
-| ⚙️ **[REPO_NAME](https://github.com/Abdullah22-22/REPO_NAME)** | Short description of what it does and why you built it. | `Java` `Spring Boot` `MySQL` |
-| 🌐 **[REPO_NAME](https://github.com/Abdullah22-22/REPO_NAME)** | Short description of what it does and why you built it. | `React` `TypeScript` `MongoDB` |
+| 🏦 **SplitPay** 🔒 | A FinTech startup project for splitting and settling shared payments, built on Open Banking APIs. Full-stack: Spring Boot backend, React web client and a React Native mobile app. <br/>*Private repository — happy to walk recruiters and hiring teams through the codebase on request.* | `Java` `Spring Boot` `React` `React Native` `SQL` |
+| ✈️ **[Pilot Flight Planning System](https://github.com/Abdullah22-22/Pilot-Flight-Planning-System)** | A flight planning tool that helps pilots calculate routes and prepare pre-flight data, with a clean browser-based interface. | `Python` `HTML` `CSS` |
 
 <div align="center">
   <a href="https://github.com/Abdullah22-22?tab=repositories">
-    <img src="https://img.shields.io/badge/See%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/See%20All%2019%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </div>
 
@@ -224,7 +223,9 @@ flowchart LR
 
 | Area | Details |
 |:--|:--|
-| ☕ **Java** | OOP, clean architecture, Spring Boot fundamentals |
+| 🟨 **JavaScript / TypeScript** | My most-used stack — Node.js, Express, React and React Native |
+| ☕ **Java** | OOP, Spring Boot, clean architecture — the backend of SplitPay |
+| 🐍 **Python** | Scripting, automation and web projects like the Flight Planning System |
 | ⚙️ **Backend APIs** | REST design, authentication with JWT & OAuth 2.0, error handling |
 | 🗄️ **Databases** | SQL schema design & queries (PostgreSQL, MySQL), NoSQL with MongoDB |
 | 📱 **Mobile** | Cross-platform apps with React Native & Expo |
@@ -240,6 +241,8 @@ flowchart LR
 
 I'm currently looking for **internship and junior backend opportunities** in Finland.
 Feel free to reach out — I'd love to hear about what you're building.
+
+*Some of my work lives in private repositories. If you're a company evaluating my skills, get in touch and I'll gladly give you a walkthrough of the code.*
 
 <a href="https://www.linkedin.com/in/abdullah-al-tameemi-b75605325/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:abdullahaltameemi28@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
