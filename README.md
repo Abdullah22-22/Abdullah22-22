@@ -1,16 +1,251 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Abdullah22-22/Abdullah22-22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Abdullah%20Al-Tameemi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend-Focused%20Full-Stack%20Developer%20%7C%20FinTech%20Enthusiast&descAlignY=55&descSize=16" width="100%"/>
 
-Here are some ideas to get you started:
+<a href="https://github.com/Abdullah22-22">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=680&lines=Software+Engineering+Student+%40+Metropolia+UAS;Backend-Focused+Full-Stack+Developer;Java+%7C+Python+%7C+Node.js+%7C+TypeScript;Building+in+FinTech+%26+Open+Banking;Helsinki%2C+Finland+%F0%9F%87%AB%F0%9F%87%AE" alt="Typing SVG" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<a href="https://www.linkedin.com/in/abdullah-al-tameemi-b75605325/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/Abdullah22-22"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="mailto:YOUR@EMAIL.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Abdullah22-22&label=Profile%20Views&color=36BCF7&style=flat-square"/>
+<img src="https://img.shields.io/badge/Open%20to-Internship%20%26%20Junior%20Roles-2ea44f?style=flat-square"/>
+<img src="https://img.shields.io/badge/Based%20in-Helsinki%2C%20Finland-36BCF7?style=flat-square"/>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a **Software Engineering student at Metropolia University of Applied Sciences** in Helsinki, and a full-stack developer whose heart is on the **backend** — APIs, data models, and the logic that makes systems actually work.
+
+I started coding in **2024** and have been building relentlessly ever since. What began as curiosity turned into a focus on **backend engineering with Java**, alongside Python and Node.js.
+
+I'm especially drawn to **FinTech**. I'm currently building a startup project around **Open Banking** — connecting to real banking APIs to turn financial data into something genuinely useful. I don't know yet whether the idea will succeed, but I've learned more from building it than from any tutorial.
+
+```yaml
+name:         Abdullah Al-Tameemi
+role:         Software Engineering Student · Backend-Focused Developer
+location:     Helsinki, Finland 🇫🇮
+university:   Metropolia University of Applied Sciences
+coding_since: 2024
+core_stack:   [Java, Python, Node.js, TypeScript, SQL]
+passion:      FinTech · Open Banking · Clean Backend Architecture
+building:     An Open Banking startup project
+status:       Open to internships & junior developer roles
+```
+
+### 🎯 Current Focus
+
+- 🎓 Studying Software Engineering @ **Metropolia UAS**
+- ☕ Going deep into **Java** — OOP, Spring Boot, clean architecture
+- 🏦 Building a **FinTech startup project** on top of Open Banking APIs
+- 🔧 Designing and consuming **REST APIs**, databases, and backend services
+- 📱 Shipping cross-platform mobile apps with **React Native & Expo**
+- 💼 **Actively looking for** an internship or junior backend role in Finland
+
+---
+
+## 🛠️ Tech Stack
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+### 💻 Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,ts,js,html,css&perline=6"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
+</p>
+
+</td>
+<td valign="top" width="50%">
+
+### ⚙️ Backend & Frameworks
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,react&perline=6"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST%20API-02569B?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OAuth%202.0-EB5424?style=flat-square&logo=auth0&logoColor=white"/>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td valign="top" width="50%">
+
+### 🗄️ Databases
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma&perline=6"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
+</p>
+
+</td>
+<td valign="top" width="50%">
+
+### 📱 Mobile & Frontend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,tailwind,firebase&perline=6"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td valign="top" width="50%">
+
+### 🐳 DevOps & Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,bash,postman&perline=6"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
+</p>
+
+</td>
+<td valign="top" width="50%">
+
+### 🧰 Environment
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,idea,npm,vite&perline=6"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white"/>
+  <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white"/>
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏗️ How I Build
+
+```mermaid
+flowchart LR
+    A["📱 React Native + Expo"] --> GW
+    B["🌐 React Web Client"] --> GW["🚪 REST API Layer"]
+    GW --> AUTH["🔐 Auth · JWT / OAuth 2.0"]
+    GW --> SVC["⚙️ Business Logic<br/>Java · Node.js · Python"]
+    SVC --> BANK["🏦 Open Banking APIs"]
+    SVC --> SQL[("🐘 PostgreSQL / MySQL")]
+    SVC --> NO[("🍃 MongoDB")]
+    subgraph INFRA["🐳 Docker · 🐧 Linux · 🔧 Git"]
+        AUTH
+        SVC
+    end
+```
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abdullah22-22&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&include_all_commits=true"/>
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah22-22&layout=compact&hide_border=true&theme=tokyonight&langs_count=8"/>
+
+<br/>
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Abdullah22-22&hide_border=true&theme=tokyonight"/>
+
+<br/>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah22-22&theme=tokyo-night&hide_border=true&area=true"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Abdullah22-22&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/Abdullah22-22/REPO_ONE">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abdullah22-22&repo=REPO_ONE&theme=tokyonight&hide_border=true"/>
+</a>
+<a href="https://github.com/Abdullah22-22/REPO_TWO">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abdullah22-22&repo=REPO_TWO&theme=tokyonight&hide_border=true"/>
+</a>
+<a href="https://github.com/Abdullah22-22/REPO_THREE">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abdullah22-22&repo=REPO_THREE&theme=tokyonight&hide_border=true"/>
+</a>
+<a href="https://github.com/Abdullah22-22/REPO_FOUR">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Abdullah22-22&repo=REPO_FOUR&theme=tokyonight&hide_border=true"/>
+</a>
+
+</div>
+
+---
+
+## 💡 What I'm Good At
+
+| Area | Details |
+|:--|:--|
+| ☕ **Java** | OOP, clean architecture, Spring Boot fundamentals |
+| ⚙️ **Backend APIs** | REST design, authentication with JWT & OAuth 2.0, error handling |
+| 🗄️ **Databases** | SQL schema design & queries (PostgreSQL, MySQL), NoSQL with MongoDB |
+| 📱 **Mobile** | Cross-platform apps with React Native & Expo |
+| 🌐 **Frontend** | React, TypeScript, Tailwind CSS |
+| 🐳 **Tooling** | Docker, Git & GitHub, Linux, Postman |
+| 🏦 **FinTech** | Open Banking APIs, financial data handling, secure integrations |
+
+---
+
+<div align="center">
+
+### 💬 Let's connect
+
+I'm currently looking for **internship and junior backend opportunities** in Finland.
+Feel free to reach out — I'd love to hear about what you're building.
+
+<a href="https://www.linkedin.com/in/abdullah-al-tameemi-b75605325/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:YOUR@EMAIL.com"><img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%"/>
+
+</div>
