@@ -8,6 +8,7 @@
 
 <br/>
 
+<a href="https://abdullah-portfolio-rose.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/abdullah-al-tameemi-b75605325/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/Abdullah22-22"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="mailto:abdullahaltameemi28@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -210,6 +211,7 @@ flowchart LR
 |:--|:--|:--|
 | 🏦 **SplitPay** 🔒 | A FinTech startup project for splitting and settling shared payments, built on Open Banking APIs. Full-stack: Spring Boot backend, React web client and a React Native mobile app. <br/>*Private repository — happy to walk recruiters and hiring teams through the codebase on request.* | `Java` `Spring Boot` `React` `React Native` `SQL` |
 | ✈️ **[Pilot Flight Planning System](https://github.com/Abdullah22-22/Pilot-Flight-Planning-System)** | A flight planning tool that helps pilots calculate routes and prepare pre-flight data, with a clean browser-based interface. | `Python` `HTML` `CSS` |
+| 🎨 **[Portfolio](https://github.com/Abdullah22-22/portfolio)** | My personal site — bilingual (English / Finnish), light & dark theme, fully content-driven from JSON, no UI framework. **[Live site →](https://abdullah-portfolio-rose.vercel.app)** | `React 19` `Vite` `React Router` `CSS` |
 
 <div align="center">
   <a href="https://github.com/Abdullah22-22?tab=repositories">
