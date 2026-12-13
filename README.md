@@ -37,7 +37,8 @@ role:         Software Engineering Student · Backend-Focused Developer
 location:     Helsinki, Finland 🇫🇮
 university:   Metropolia University of Applied Sciences
 coding_since: 2024
-core_stack:   [JavaScript, TypeScript, Python, Java, SQL]
+core_stack:   [Java, SQL, Python, JavaScript, TypeScript]
+quality:      [JUnit, Jenkins, Docker, SonarQube, GitHub Actions]
 passion:      FinTech · Open Banking · Clean Backend Architecture
 building:     An Open Banking startup project
 status:       Open to internships & junior developer roles
@@ -49,6 +50,7 @@ status:       Open to internships & junior developer roles
 - ☕ Going deep into **Java & Spring Boot** — OOP and clean architecture
 - 🏦 Building **SplitPay**, a FinTech startup project on top of Open Banking APIs
 - 🔧 Designing and consuming **REST APIs**, databases, and backend services
+- 🧪 Writing **tests and CI/CD pipelines** — JUnit, Jenkins, Docker, SonarQube
 - 📱 Shipping cross-platform mobile apps with **React Native & Expo**
 - 💼 **Actively looking for** an internship or junior backend role in Finland
 
@@ -203,19 +205,19 @@ flowchart LR
 
 ## 🚀 Featured Projects
 
-<!--
-  أضف صفًا جديدًا لكل مشروع تريد عرضه.
--->
-
 | Project | Description | Tech |
 |:--|:--|:--|
 | 🏦 **SplitPay** 🔒 | A FinTech startup project for splitting and settling shared payments, built on Open Banking APIs. Full-stack: Spring Boot backend, React web client and a React Native mobile app. <br/>*Private repository — happy to walk recruiters and hiring teams through the codebase on request.* | `Java` `Spring Boot` `React` `React Native` `SQL` |
+| 📦 **[Pakettimies](https://github.com/Abdullah22-22/Package-manager)** | A self-hosted package manager built by our team over eight sprints. Secure login with PBKDF2, four interface languages (including Arabic and Japanese), 196 tests, Jenkins, SonarQube and a multi-platform Docker image. *Team project.* | `Java` `JavaFX` `MariaDB` `Jenkins` `Docker` |
+| 🏬 **[MallPlanner](https://github.com/Abdullah22-22/MallPlanner)** | A desktop app for planning mall floor space and estimating profit. 45 JUnit tests with 95% coverage on the service layer, a Jenkins pipeline and Docker. *Team project.* | `Java` `JavaFX` `MariaDB` `JUnit` `Jenkins` |
+| 🏛️ **[GovSim](https://github.com/Abdullah22-22/GovSim)** | A city-management game where an AI advisor suggests decisions for dangerous events, with 115 unit tests. *Team project.* | `Java` `JavaFX` `MySQL` `Groq API` |
+| 💳 **[Manage Wallet](https://github.com/Abdullah22-22/mange-wallet)** | A personal finance app on the TrueLayer Open Banking API (sandbox), where I worked out the data model behind SplitPay. *Team project.* **[Live demo →](https://mange-wallet-0-1.vercel.app)** | `React` `Node.js` `MongoDB` `Python` |
 | ✈️ **[Pilot Flight Planning System](https://github.com/Abdullah22-22/Pilot-Flight-Planning-System)** | A flight planning tool that helps pilots calculate routes and prepare pre-flight data, with a clean browser-based interface. | `Python` `HTML` `CSS` |
 | 🎨 **[Portfolio](https://github.com/Abdullah22-22/portfolio)** | My personal site — bilingual (English / Finnish), light & dark theme, fully content-driven from JSON, no UI framework. **[Live site →](https://abdullah-portfolio-rose.vercel.app)** | `React 19` `Vite` `React Router` `CSS` |
 
 <div align="center">
   <a href="https://github.com/Abdullah22-22?tab=repositories">
-    <img src="https://img.shields.io/badge/See%20All%2019%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/See%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </div>
 
@@ -225,14 +227,15 @@ flowchart LR
 
 | Area | Details |
 |:--|:--|
-| 🟨 **JavaScript / TypeScript** | My most-used stack — Node.js, Express, React and React Native |
-| ☕ **Java** | OOP, Spring Boot, clean architecture — the backend of SplitPay |
+| ☕ **Java** | OOP, Spring Boot, JavaFX, clean architecture — the backend of SplitPay |
+| 🧪 **Testing & CI/CD** | JUnit, test coverage with JaCoCo, Jenkins pipelines, SonarQube, Docker images |
+| 🟨 **JavaScript / TypeScript** | Node.js, Express, React and React Native |
 | 🐍 **Python** | Scripting, automation and web projects like the Flight Planning System |
 | ⚙️ **Backend APIs** | REST design, authentication with JWT & OAuth 2.0, error handling |
 | 🗄️ **Databases** | SQL schema design & queries (PostgreSQL, MySQL), NoSQL with MongoDB |
 | 📱 **Mobile** | Cross-platform apps with React Native & Expo |
 | 🌐 **Frontend** | React, TypeScript, Tailwind CSS |
-| 🐳 **Tooling** | Docker, Git & GitHub, Linux, Postman |
+| 🐳 **Tooling** | Docker, Jenkins, GitHub Actions, Git & GitHub, Linux, Postman |
 | 🏦 **FinTech** | Open Banking APIs, financial data handling, secure integrations |
 
 ---
